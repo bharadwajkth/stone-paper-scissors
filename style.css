@@ -1,0 +1,58 @@
+* {
+    background-color:antiquewhite;
+}
+
+
+.container {
+    width: 70%;
+    margin: auto;
+    text-align: center;
+    height: 100%;
+}
+
+.game-window {
+    display: flex;
+    height: 50%;
+}
+
+.player,
+.computer {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.image-play {
+    width: 50px;
+    height: 50px;
+}
+
+.choices {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+h1 {
+  margin: 30px;
+  font-family: 'Lobster', cursive;
+  text-shadow: 5px 0 #232931;
+  font-size: 5rem;
+  color: #4ECCA3;
+}
+
+p {
+      font-family: 'Indie Flower', cursive;
+
+}
+
+img {
+    width: 40%;
+}
+
+h3 {
+    font-size: 2rem;
+}
+
